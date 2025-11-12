@@ -1,0 +1,20 @@
+{
+  "name": "my-own-wasapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@octokit/webhooks": "^14.1.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.2",
+    "ytdlp-nodejs": "^2.3.5"
+  }
+}
